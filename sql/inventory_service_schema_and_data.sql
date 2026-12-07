@@ -1,0 +1,17 @@
+CREATE DATABASE IF NOT EXISTS inventory_db;
+USE inventory_db;
+
+CREATE TABLE IF NOT EXISTS inventory (
+    id BIGINT PRIMARY KEY AUTO_INCREMENT,
+    sku VARCHAR(100) NOT NULL UNIQUE,
+    quantity INT NOT NULL
+);
+
+INSERT INTO inventory (sku, quantity) VALUES
+('SKU-IPHONE-15', 35),
+('SKU-S24-ULTRA', 0),
+('SKU-PIXEL-9', 18),
+('SKU-ONEPLUS-12', 0),
+('SKU-XIAOMI-14', 42)
+ON DUPLICATE KEY UPDATE
+    quantity = VALUES(quantity);

@@ -1,0 +1,9 @@
+C:\microservice-project\product-service\src\main\java\com\example\product\entity\Product.java
+C:\microservice-project\product-service\src\main\java\com\example\product\client\InventoryClient.java
+C:\microservice-project\product-service\src\main\java\com\example\product\dto\InventoryStatusResponse.java
+C:\microservice-project\product-service\src\main\java\com\example\product\controller\ProductController.java
+C:\microservice-project\product-service\src\main\java\com\example\product\service\ProductService.java
+C:\microservice-project\product-service\src\main\java\com\example\product\dto\ProductUpsertRequest.java
+C:\microservice-project\product-service\src\main\java\com\example\product\dto\ProductResponse.java
+C:\microservice-project\product-service\src\main\java\com\example\product\repository\ProductRepository.java
+C:\microservice-project\product-service\src\main\java\com\example\product\ProductServiceApplication.java
